@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zara Skincare | Botanical skincare for slower rituals</title>
+  <meta name="description" content="Zara Skincare is a Pakistani botanical skincare brand. Cold-pressed oils, refillable glass and plant-first formulas, made in small batches in Lahore." />
+  <meta name="theme-color" content="#2B151D" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%232B151D'/><text x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-style='italic' font-weight='700' font-size='40' fill='%23F4EDE4'>Z</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="assets/img/hero.jpg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" id="nav">
+    <nav class="nav__bar container" aria-label="Main">
+      <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#bestsellers">Bestsellers</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+      <a href="#top" class="nav__logo" aria-label="Zara Skincare home">Zara</a>
+      <div class="nav__actions">
+        <label class="nav__search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" id="searchInput" placeholder="Search product..." aria-label="Search product" />
+        </label>
+        <button class="icon-btn" id="cartBtn" aria-label="Open bag">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="icon-btn__badge" id="cartCount" hidden>0</span>
+        </button>
+        <button class="icon-btn icon-btn--hide-sm" aria-label="Account">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1.2-3.6 3.8-5.5 7-5.5s5.8 1.9 7 5.5"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero__media">
+        <img src="assets/img/hero.jpg" alt="Calm botanical courtyard with plants and natural textures" />
+      </div>
+      <div class="hero__shade"></div>
+      <div class="hero__content container">
+        <h1 class="hero__title">
+          <span class="line"><span>Botanical</span></span>
+          <span class="line"><span><em class="serif peach">Skincare</em> for</span></span>
+          <span class="line"><span>slower rituals</span></span>
+        </h1>
+        <p class="hero__text">Cold-pressed oils, refillable glass and plant-first formulas, made in small batches in Lahore so your shelf stays simple and your skin stays calm.</p>
+        <a href="#shop" class="btn btn--cream hero__cta">Shop now <span class="arrow">&rarr;</span></a>
+      </div>
+      <aside class="hero__stat glass">
+        <p>Plant-derived.<br />Refillable.<br />Skin-kind.</p>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4 2.5-6.5 7-6.5 0 4.5-2.8 6.5-7 6.5Z"/><path d="M12 14c0-3.4-2.2-5.5-6-5.5 0 3.8 2.4 5.5 6 5.5Z"/></svg>
+        <strong class="serif" data-count="96" data-suffix="%">96%</strong>
+      </aside>
+      <a href="#shop" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- ============ PRODUCTS ============ -->
+    <section class="section products" id="shop">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="heading" data-reveal>
+            <span class="muted">Plant-first essentials,</span><br />
+            <span class="muted">bestselling</span> <span class="spark">&#10023;</span> <em class="serif">Products</em>
+          </h2>
+          <a href="#shop" class="link-arrow" data-reveal>More products <span>&rarr;</span></a>
+        </div>
+
+        <div class="carousel" data-reveal>
+          <button class="carousel__arrow carousel__arrow--prev" id="prevBtn" aria-label="Previous products">
+            <svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          </button>
+          <div class="carousel__track" id="productTrack"><!-- rendered by JS --></div>
+          <button class="carousel__arrow carousel__arrow--next" id="nextBtn" aria-label="Next products">
+            <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+          <p class="carousel__empty" id="emptyState" hidden>No products match your search.</p>
+        </div>
+        <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+      </div>
+    </section>
+
+    <!-- ============ STORY ============ -->
+    <section class="story" id="about">
+      <div class="story__sticky">
+        <div class="story__card" id="storyCard">
+          <img src="assets/img/story.jpg" alt="Hands preparing botanical oils in an apothecary" />
+          <div class="story__shade"></div>
+          <p class="story__text" id="storyText">We blend <em class="serif peach">skincare</em> you can trust for years to come, through busy mornings and <em class="serif peach">slow evenings.</em> Every bottle is poured by hand in our Lahore apothecary, from <em class="serif peach">cold-pressed botanicals</em> and nothing you can&rsquo;t pronounce.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES ============ -->
+    <section class="features container" aria-label="Our promises">
+      <div class="feature" data-reveal>
+        <span class="feature__icon"><svg viewBox="0 0 24 24"><path d="M12 21v-8"/><path d="M12 13c0-3.6 2.4-6 6.5-6 0 4-2.6 6-6.5 6Z"/><path d="M12 13c0-3.6-2.4-6-6.5-6 0 4 2.6 6 6.5 6Z"/></svg></span>
+        <p><em class="serif">Cold</em><br />Pressed</p>
+      </div>
+      <div class="feature" data-reveal>
+        <span class="feature__icon"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-14 5.3M4 12a8 8 0 0 1 14-5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></span>
+        <p><em class="serif">Endless</em><br />Refills</p>
+      </div>
+      <div class="feature" data-reveal>
+        <span class="feature__icon"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></span>
+        <p><em class="serif">Cruelty</em><br />Free, always</p>
+      </div>
+    </section>
+
+    <!-- ============ RITUALS ============ -->
+    <section class="section rituals">
+      <div class="container">
+        <h2 class="heading" data-reveal>
+          <span class="muted">Explore our gentle and</span><br />
+          <span class="muted">plant-first</span> <span class="spark">&#10023;</span> <em class="serif">Rituals</em>
+        </h2>
+        <div class="rituals__grid">
+          <a href="#shop" class="ritual" data-reveal>
+            <img src="assets/img/r-face.jpg" alt="Hands holding a jar of face cream" loading="lazy" />
+            <div class="ritual__body"><span>Explore</span><em class="serif">FaceRitual</em><span class="pill-btn">Shop <b>&rarr;</b></span></div>
+          </a>
+          <a href="#shop" class="ritual" data-reveal>
+            <img src="assets/img/r-body.jpg" alt="Feet in a warm bath with flowers" loading="lazy" />
+            <div class="ritual__body"><span>Explore</span><em class="serif">BodyBloom</em><span class="pill-btn">Shop <b>&rarr;</b></span></div>
+          </a>
+          <a href="#shop" class="ritual" data-reveal>
+            <img src="assets/img/r-bath.jpg" alt="Stone bathtub beside a palm in a calm bathroom" loading="lazy" />
+            <div class="ritual__body"><span>Explore</span><em class="serif">BathHouse</em><span class="pill-btn">Shop <b>&rarr;</b></span></div>
+          </a>
+          <a href="#shop" class="ritual" data-reveal>
+            <img src="assets/img/r-home.jpg" alt="Lit candle in a glass jar" loading="lazy" />
+            <div class="ritual__body"><span>Explore</span><em class="serif">HomeGlow</em><span class="pill-btn">Shop <b>&rarr;</b></span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BEST SELLERS / NEW ARRIVAL ============ -->
+    <section class="section split" id="bestsellers">
+      <div class="container split__row">
+        <div class="split__text" data-reveal>
+          <h2 class="title">Best <em class="serif">sellers</em></h2>
+          <p>Our three most-refilled bottles: an ubtan cleansing gel, a rose and multani clay toner and a body milk, poured into amber glass that protects every botanical from the light.</p>
+          <a href="#shop" class="btn btn--dark">Shop now <span class="arrow">&rarr;</span></a>
+        </div>
+        <div class="split__media wipe split__media--right">
+          <img src="assets/img/bestsellers.jpg" alt="Amber glass bottles among botanicals and stones" loading="lazy" />
+        </div>
+      </div>
+      <div class="container split__row split__row--reverse">
+        <div class="split__media wipe">
+          <img src="assets/img/new-arrival.jpg" alt="Saffron Glow Drops collection on a warm background" loading="lazy" />
+        </div>
+        <div class="split__text" data-reveal>
+          <h2 class="title">New <em class="serif">Arrival</em></h2>
+          <p>Saffron Glow Drops: a featherweight facial oil with bakuchiol and Kashmiri saffron, for a soft, even glow that lasts all day.</p>
+          <a href="#shop" class="btn btn--dark">Shop now <span class="arrow">&rarr;</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="section gallery" id="gallery">
+      <div class="container section__head">
+        <h2 class="heading" data-reveal>
+          <span class="muted">Thoughtful, skin-first ideas</span><br />
+          <span class="muted">and inspiration</span> <span class="spark">&#10023;</span> <em class="serif">Gallery</em>
+        </h2>
+        <a href="#gallery" class="link-arrow" data-reveal>Follow @zaraskincare <span>&rarr;</span></a>
+      </div>
+      <div class="gallery__track" id="galleryTrack">
+        <figure class="g-item"><img src="assets/img/g-drop.jpg" alt="Drop of facial oil from an amber bottle" loading="lazy" /><figcaption><em class="serif">Drop</em> Ritual</figcaption></figure>
+        <figure class="g-item g-item--tall"><img src="assets/img/g-rose.jpg" alt="Single pink rose in a glass vase" loading="lazy" /><figcaption><em class="serif">Rose</em> Harvest</figcaption></figure>
+        <figure class="g-item"><img src="assets/img/g-batch.jpg" alt="Botanical oils poured by hand in small batches" loading="lazy" /><figcaption><em class="serif">Small</em> Batch</figcaption></figure>
+        <figure class="g-item g-item--square"><img src="assets/img/g-wraps.jpg" alt="Handmade soaps wrapped in linen" loading="lazy" /><figcaption><em class="serif">Paper</em> Wraps</figcaption></figure>
+        <figure class="g-item"><img src="assets/img/g-gold.jpg" alt="Warm oil massage ritual" loading="lazy" /><figcaption><em class="serif">Oil</em> Massage</figcaption></figure>
+        <figure class="g-item g-item--square"><img src="assets/img/g-texture.jpg" alt="Swatch of whipped cream texture" loading="lazy" /><figcaption><em class="serif">Whipped</em> Texture</figcaption></figure>
+        <figure class="g-item"><img src="assets/img/g-linen.jpg" alt="Soap and towel on a ceramic dish" loading="lazy" /><figcaption><em class="serif">Soft</em> Linen</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ============ REVIEWS ============ -->
+    <section class="section reviews-wrap">
+      <div class="container">
+        <div class="reviews" data-reveal>
+          <div class="reviews__score">
+            <p class="reviews__rating"><span class="serif" id="ratingNum">0.0</span><small>/5</small></p>
+            <p class="reviews__count">More than <b id="reviewNum">0</b><br />five-star reviews for our refillable range</p>
+          </div>
+          <div class="reviews__marquee">
+            <div class="reviews__track" id="reviewTrack"><!-- rendered by JS --></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MISSION ============ -->
+    <section class="section mission">
+      <div class="container">
+        <div class="mission__fan" id="fan">
+          <img src="assets/img/m-left.jpg" alt="Hands with facial oil dropper" loading="lazy" class="fan fan--l" />
+          <img src="assets/img/m-portrait.jpg" alt="Portrait of a woman with glowing skin" loading="lazy" class="fan fan--c" />
+          <img src="assets/img/m-right.jpg" alt="Facial serum with rose quartz tools" loading="lazy" class="fan fan--r" />
+        </div>
+        <p class="mission__text" id="missionText">Discover our commitment to <img class="inline-pill" src="assets/img/pill.jpg" alt="" /> <em class="serif rust">plant-born</em> ingredients, low-waste refills and <em class="serif rust">fair sourcing</em> partnerships, all poured to support healthier skin and a <em class="serif rust">gentler planet.</em></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__news">
+          <h3>Slow notes, <em class="serif peach">once a month</em></h3>
+          <form class="news-form" id="newsForm" novalidate>
+            <input type="email" id="newsEmail" placeholder="you@example.com" aria-label="Email address" required />
+            <button type="submit" class="btn btn--cream">Subscribe</button>
+          </form>
+        </div>
+        <div class="footer__cols">
+          <div><h4 class="serif">Shop</h4><a href="#shop">Face</a><a href="#shop">Body</a><a href="#shop">Bath</a><a href="#shop">Refills</a></div>
+          <div><h4 class="serif">About</h4><a href="#about">Our apothecary</a><a href="#about">Ingredients</a><a href="#gallery">Journal</a></div>
+          <div><h4 class="serif">Help</h4><a href="#top">Shipping</a><a href="#top">Returns</a><a href="mailto:hello@zaraskincare.pk">Contact</a></div>
+        </div>
+      </div>
+      <div class="footer__mark" id="footerMark" aria-hidden="true"><span>Zara</span></div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 Zara Skincare, Lahore. Photos via Unsplash.</p>
+        <a href="#top" class="link-arrow link-arrow--light">Back to top <span>&uarr;</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ BAG DRAWER ============ -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="drawer" aria-label="Your bag" aria-hidden="true">
+    <div class="drawer__head">
+      <h3>Your <em class="serif">bag</em></h3>
+      <button class="icon-btn icon-btn--line" id="closeDrawer" aria-label="Close bag">
+        <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <ul class="drawer__items" id="cartItems"></ul>
+    <p class="drawer__empty" id="cartEmpty">Your bag is empty. <a href="#shop" data-close>Find your ritual &rarr;</a></p>
+    <div class="drawer__foot">
+      <div class="drawer__row"><span>Subtotal</span><strong id="cartSubtotal">Rs 0</strong></div>
+      <p class="drawer__note">Free delivery across Pakistan over Rs 5,000. Cash on delivery available.</p>
+      <button class="btn btn--dark btn--block" id="checkoutBtn">Checkout</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
