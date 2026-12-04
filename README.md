@@ -25,4 +25,4 @@ docs/             Design comparison with the reference video
 - Scroll-driven story card, word-by-word text reveal, gallery drift, review marquee with count-up rating
 - Newsletter validation, mobile menu, reduced-motion support
 
-Fonts: Hanken Grotesk + Playfair Display (Google Fonts).
+Fonts: Bricolage Grotesque (headings), Plus Jakarta Sans (body), DM Serif Display Italic (accents & logo) via Google Fonts.
